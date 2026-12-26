@@ -131,7 +131,7 @@ google_analytics: UA-XXXXXXX-X
 ### 博客网址配置
 
 ```
-# Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
+# Your website URL (e.g. https://barryclark.github.io or https://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
 url: https://yourname.github.io
 ```
@@ -335,7 +335,7 @@ footer-links:
 
 ## 添加网站计数
 
-网站统计[由不蒜子](http://busuanzi.ibruce.info/)提供支持，就是可以统计网站当前访问次数和人数。配置也非常简单，[官方指引](http://ibruce.info/2015/04/04/busuanzi/#more)在这里。
+网站统计[由不蒜子](https://busuanzi.ibruce.info/)提供支持，就是可以统计网站当前访问次数和人数。配置也非常简单，[官方指引](https://ibruce.info/2015/04/04/busuanzi/#more)在这里。
 
 ### 修改页面html
 
@@ -359,7 +359,7 @@ footer-links:
 
 ### style标签说明
 
-可以通过style标签改变字体颜色与大小。具体参考:[html颜色表](http://xh.5156edu.com/page/z1015m9220j18754.html)和[html style属性](https://www.geeksforgeeks.org/html-style-attribute/)
+可以通过style标签改变字体颜色与大小。具体参考:[html颜色表](https://xh.5156edu.com/page/z1015m9220j18754.html)和[html style属性](https://www.geeksforgeeks.org/html-style-attribute/)
 
 eg.  `style="font-family:arial;color:Gainsboro;font-size:10px; text-align:right;width:200px;background-color:gray;`
 
