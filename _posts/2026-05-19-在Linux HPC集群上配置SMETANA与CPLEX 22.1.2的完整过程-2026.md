@@ -16,12 +16,16 @@ SMETANA 是一款用于分析微生物群落代谢相互作用的工具。在处
 首先需要获取 IBM ILOG CPLEX Optimization Studio 的 Linux 安装包（通常为 `.bin` 格式）。
 
 1. 赋予安装包执行权限并运行：
+
    ```bash
    chmod +x cplex_studio2212.linux_x86_64.bin
    ./cplex_studio2212.linux_x86_64.bin
    ```
-2. 按照终端提示完成安装，输入 `1` 接受许可协议。
-3. 记录安装路径。如果是普通用户权限，默认路径通常为 `~/ibm/ILOG/CPLEX_Studio2212`。
+
+3. 按照终端提示完成安装，输入 `1` 接受许可协议。
+
+4. 记录安装路径。如果是普通用户权限，默认路径通常为 `~/ibm/ILOG/CPLEX_Studio2212`。
+
 ---
 
 ## 2. 创建 Python 3.12 虚拟环境
